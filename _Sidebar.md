@@ -1,5 +1,5 @@
 ## Getting Started
-- [Installation](https://github.com/recycling/wiki/Getting-Started#installation)
+- [Installation](https://github.com/suleigolden/recycling/wiki/Getting-Started#installation)
 - [Prerequisites](https://github.com/myproject/wiki/Getting-Started#prerequisites)
 - [Initial Configuration](https://github.com/myproject/wiki/Getting-Started#initial-configuration)
 - [Project Structure](https://github.com/myproject/wiki/Getting-Started#project-structure)
