@@ -1,7 +1,7 @@
 # Getting Started
 
-## Retirements
-- List any prerequisites or dependencies users need to have.
+## Requirements
+- List any Requirements or dependencies users need to have.
 
 ## Installation
 - Instructions for installing the project.
