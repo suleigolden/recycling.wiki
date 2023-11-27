@@ -1,5 +1,5 @@
 ## Getting Started
-- [Retirements](https://github.com/myproject/wiki/Getting-Started#retirements)
+- [Requirements](https://github.com/myproject/wiki/Getting-Started#requirements)
 - [Installation](https://github.com/suleigolden/recycling/wiki/Getting%E2%80%90Started#installation)
 - [Project Structure](https://github.com/myproject/wiki/Getting-Started#project-structure)
 
