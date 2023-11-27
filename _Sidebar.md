@@ -17,7 +17,6 @@
 4. [Routing](#4-routing)
    - [React Router Setup](#react-router-setup)
    - [Route Configuration](#route-configuration)
-   - [Navigation Guards](#navigation-guards)
 5. [Data Fetching](#5-data-fetching)
    - [API Integration](#api-integration)
    - [Axios/Fetch Configuration](#axiosfetch-configuration)
