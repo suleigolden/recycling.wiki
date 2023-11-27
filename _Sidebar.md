@@ -1,8 +1,5 @@
 ### Table of Contents
 
-1. [Home][home]
-2. [Technical Documentation][techdocs]
-3. [User Manual][usermanual]
 4. [Getting Started](#1-getting-started)
    - [Installation](#installation)
    - [Prerequisites](#prerequisites)
